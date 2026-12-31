@@ -1,0 +1,1 @@
+{"apiVersion":1,"author":"Mewi Studio","description":"B站热门、解析BV号视频信息","entry":"main.py","id":"bilibili","name":"刷哔哩哔哩","permissions":["message.receive","message.reply","log","config","network"],"version":"1.0.0"}
